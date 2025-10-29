@@ -1,0 +1,5 @@
+# Create a ship with 0 torpedoes, they never fail
+GT4500,0,0,1,0
+TORPEDO,SINGLE  # should fail firing 1 torpedo
+TORPEDO,SINGLE
+TORPEDO,SINGLE
