@@ -1,3 +1,3 @@
-# Create a ship with 10 torpedoes 5 each slot, they never fail
-GT4500,5,0,5,0
-TORPEDO,ALL  # should fire all torpedoes
+# FIRE PRIM F BUT SEC F
+GT4500,0,0,0,0
+TORPEDO,SINGLE  # FAILS TO FIRE BECAUSE ALL IS EMPTY

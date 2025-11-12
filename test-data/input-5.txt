@@ -1,5 +1,4 @@
-# Create a ship with 0 torpedoes, they never fail
-GT4500,0,0,1,0
-TORPEDO,SINGLE  # should fail firing 1 torpedo
-TORPEDO,SINGLE
-TORPEDO,SINGLE
+# FIRE SEC S
+GT4500,1,0,1,0
+TORPEDO,SINGLE  # FIRE FROM PRIM SUC
+TORPEDO,SINGLE  # FIRE FROM SEC SUC
