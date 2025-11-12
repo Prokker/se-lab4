@@ -1,0 +1,3 @@
+# FIRE ALL S/F
+GT4500,10,0,10,0
+TORPEDO,ALL  # fires all succesfully
